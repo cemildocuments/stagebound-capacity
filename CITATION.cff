@@ -2,7 +2,12 @@ cff-version: 1.2.0
 type: software
 message: "Please cite the StageBound capacity and sharing experiments."
 title: "StageBound capacity and sharing experiments for security updates"
-version: "1.0.0"
+version: "v1.0.0"
+date-released: 2026-12-31
+doi: "10.5281/zenodo.25851044"
+repository-code: "https://github.com/cemildocuments/stagebound-capacity"
+url: "https://github.com/cemildocuments/stagebound-capacity/releases/tag/v1.0.0"
+commit: "328569d85d3974ef88d7092d2c657a48d91e9753"
 license: MIT
 authors:
   - family-names: Yavas

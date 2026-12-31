@@ -4,6 +4,12 @@ StageBound schedules tests of frozen upgrade plans. An approved exception allows
 
 The main replay uses six Ubuntu and two Debian cloud templates. A separate workload uses the dates of security notices for nine earlier releases. The inputs, solvers, unit tests, result checksums and optional independent verifiers are included here.
 
+## Citation
+
+Yavas, C. E., Mead, N. R., Chen, L., & Shan, L. (2026). *StageBound capacity and sharing experiments for security updates* ([v1.0.0](https://github.com/cemildocuments/stagebound-capacity/releases/tag/v1.0.0)) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25851044](https://doi.org/10.5281/zenodo.25851044)
+
+See [CITATION.cff](CITATION.cff) for machine-readable citation metadata.
+
 ## Reproduce the results
 
 Run from the root of `stagebound-capacity` with Python 3.12. The standard experiment requires the Debian version comparator. Once installed, all main replays and tests run offline.
@@ -78,11 +84,9 @@ For another output path add `--results PATH`. The earlier advisory dates can als
 .venv/bin/python tools/advisory_dates.py database-all.json.bz2 DSA-list
 ```
 
-## Citation and provenance
+## Baseline provenance
 
-Use [CITATION.cff](CITATION.cff) to cite *StageBound capacity and sharing experiments for security updates*, version 1.0.0, by Cemil Emre Yavas, Nancy R. Mead, Lei Chen and Liqun Shan.
-
-The original [StageBound experiments, v1.2.0](https://doi.org/10.5281/zenodo.25846511) supply the baseline histories and 35 original output checksums. This project reproduces those results and adds one earlier advisory dataset and 18 result tables. The linked DOI identifies that earlier release.
+The original [StageBound experiments, v1.2.0](https://doi.org/10.5281/zenodo.25846511) supply the baseline histories and 35 original output checksums. This project reproduces those results and adds one earlier advisory dataset and 18 result tables.
 
 ## Original image replay
 
